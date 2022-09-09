@@ -1,6 +1,10 @@
 ### Global Foundations of Agile
 20220908
-![image](https://user-images.githubusercontent.com/83438135/189245750-02d642ed-93dc-48da-a9f2-ac3f8f5b21c7.png)
+![image](https://user-images.githubusercontent.com/83438135/189246870-e59647a4-f2ad-4002-8287-bc3e876b84c4.png)
+
+### 22/22 Badge
+20220816
+![image](https://user-images.githubusercontent.com/83438135/189246654-9c84f5ef-1e43-45fa-a090-58be6bb3c2a3.png)
 
 ### Be There Certificate
 20220708
