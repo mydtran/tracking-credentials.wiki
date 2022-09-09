@@ -3,7 +3,9 @@
 ![image](https://user-images.githubusercontent.com/83438135/189246870-e59647a4-f2ad-4002-8287-bc3e876b84c4.png)
 
 ### 22/22 Badge
-20220816
+20220816 
+22 in 2022
+Complete 22 hours of learning in 2022 to earn your 22 in 2022 badge
 ![image](https://user-images.githubusercontent.com/83438135/189246654-9c84f5ef-1e43-45fa-a090-58be6bb3c2a3.png)
 
 ### Be There Certificate
