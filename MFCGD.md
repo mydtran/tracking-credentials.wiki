@@ -2,6 +2,11 @@
 ![image](https://user-images.githubusercontent.com/83438135/210123790-764a45cf-a8a1-4a8a-bd5a-1f00059d1d3a.png)
 20221230
 
+### Product Owner Training
+_Edit: Advanced Product Owner Training_
+20221124
+![image](https://user-images.githubusercontent.com/83438135/210123833-e4c32e02-3264-459a-a2de-ed59e8ba0648.png)
+
 ### Global Foundations of Agile
 20220908
 ![image](https://user-images.githubusercontent.com/83438135/189246870-e59647a4-f2ad-4002-8287-bc3e876b84c4.png)
