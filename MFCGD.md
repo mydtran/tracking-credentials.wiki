@@ -3,7 +3,7 @@
 20221230
 
 ### Product Owner Training
-_Edit: Advanced Product Owner Training_
+_This was an Advanced Product Owner Training_
 20221124
 ![image](https://user-images.githubusercontent.com/83438135/210123833-e4c32e02-3264-459a-a2de-ed59e8ba0648.png)
 
